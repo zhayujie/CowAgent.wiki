@@ -49,4 +49,4 @@ Log in time out, reloading QR code.
 
 ## 7.登录成功但无法触发自动回复
 
-一般原因是没有收到触发自动回复的文本内容，检查下config.json中的配置，个人聊天需发送以`single_chat_prefix`配置为开头的内容 (自身发送也可触发)；群组聊天需发送以 `group_chat_prefix`配置中 为开头的内容，或被 @ 也会直接触发。
+一般原因是没有收到触发自动回复的文本内容，检查下config.json中的配置，个人聊天需发送以`single_chat_prefix`配置为开头的内容 (自身发送也可触发)；群组聊天需发送以 `group_chat_prefix`配置中 为开头的内容，或被 @ 也会直接触发。 同时群名称需要在 `group_name_white_list` 中配置。
