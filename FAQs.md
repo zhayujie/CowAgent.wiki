@@ -38,7 +38,7 @@ login.py", line 197, in process_login_info
 skey = re.findall('(.*?)', r.text, re.S)[0]
 IndexError: list index out of range
 ```
-一般原因是微信没有实名认证，前往支付板块进行实名认证后再登录。
+一般原因是微信没有实名认证，前往支付板块进行实名认证后再登录。 同时可以检查下账号是否被冻结，如果是则需要解冻。
 
 ## 6.登录超时二维码刷新Log in timeout
 ```
