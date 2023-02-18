@@ -35,4 +35,4 @@ make run_i                           # 使用交互式方式启动容器
 
 **Author:** [@limccn](https://github.com/limccn)
 
-**详细文档：** [Docker部署](https://github.com/limccn/chatgpt-on-wechat/wiki/Docker%E9%83%A8%E7%BD%B2)
+**详细文档:** [Docker部署](https://github.com/limccn/chatgpt-on-wechat/wiki/Docker%E9%83%A8%E7%BD%B2)
