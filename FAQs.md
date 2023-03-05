@@ -15,14 +15,14 @@ you can't get access to internet or wechat domain, so exit.
 2. Python版本过高 (3.10 或 3.11)，建议使用 3.7.1 ~ 3.9 版本的Python。
 
 
-## 3.登录报错XML解析失败
+## 3.登录报错XML解析失败 mismatched tag
 
 ```
 expatbuilder.py", line 223, in parseString
     parser.Parse(string, True)
 xml.parsers.expat.ExpatError: mismatched tag: line 64, column 4
 ```
-检查是否安装了 itchat-uos，以及版本是否为 1.5.0.dev0
+检查是否安装了 itchat-uos，以及版本是否为 1.5.0.dev0。另外可以 pip3 show itchat，正常itchat应该显示未安装，如果itchat存在则需要卸载掉，只保留itchat-uos即可。
 
 ## 4.登录报错 KeyError:'wxsid'
 ```
