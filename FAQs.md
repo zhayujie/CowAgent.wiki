@@ -22,7 +22,8 @@ expatbuilder.py", line 223, in parseString
     parser.Parse(string, True)
 xml.parsers.expat.ExpatError: mismatched tag: line 64, column 4
 ```
-检查是否安装了 itchat-uos，以及版本是否为 1.5.0.dev0。另外可以 pip3 show itchat，正常itchat应该显示未安装，如果itchat存在则需要卸载掉，只保留itchat-uos即可。
+~~检查是否安装了 itchat-uos，以及版本是否为 1.5.0.dev0。另外可以 pip3 show itchat，正常itchat应该显示未安装，如果itchat存在则需要卸载掉，只保留itchat-uos即可。~~
+(1.1.3后已内置itchat-uos)
 
 ## 4.登录报错 KeyError:'wxsid'
 ```
@@ -30,7 +31,7 @@ login.py", line 183, in process_login_info
     core.loginInfo['wxsid'] = core.loginInfo['BaseRequest']['Sid'] = cookies["wxsid"]
 KeyError: 'wxsid'
 ```
-一般原因为使用了itchat且无法登录网页版微信，解决方法是先卸载itchat，然后安装itchat-uos 1.5.0.dev0版本。
+~~一般原因为使用了itchat且无法登录网页版微信，解决方法是先卸载itchat，然后安装itchat-uos 1.5.0.dev0版本。~~ (1.1.3后已内置itchat-uos)
 
 ## 5.登录报错 IndexError: list index out of range
 ```
@@ -44,8 +45,8 @@ IndexError: list index out of range
 ```
 Log in time out, reloading QR code.
 ```
-这种情况多发生于linux服务器上，原因是手机扫码后有异地登录验证，会等待5s，而此时itchat判断登录超时，又刷新了二维码，导致一直登录不上。
-解决办法是修改 itchat的 login.py 源码，详细步骤参考 [Issue#8](https://github.com/zhayujie/chatgpt-on-wechat/issues/8)
+~~这种情况多发生于linux服务器上，原因是手机扫码后有异地登录验证，会等待5s，而此时itchat判断登录超时，又刷新了二维码，导致一直登录不上。
+解决办法是修改 itchat的 login.py 源码，详细步骤参考 [Issue#8](https://github.com/zhayujie/chatgpt-on-wechat/issues/8)~~ (1.1.3后已内置itchat-uos)
 
 ## 7.登录成功但无法触发自动回复
 
