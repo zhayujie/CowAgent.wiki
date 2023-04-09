@@ -59,3 +59,7 @@ Log in time out, reloading QR code.
 ## 9.AttributeError: module 'openai' has no attribute '***'
 
 执行`pip3 install -r requirements.txt`，确认依赖均已满足版本要求。
+
+## 10.You exceeded your current quota, please check your plan and billing details.
+
+这个问题是openai免费额度用完了，或者注册的时候就没送免费额度，在这里查看：https://platform.openai.com/account/usage
