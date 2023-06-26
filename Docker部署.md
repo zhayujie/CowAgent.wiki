@@ -1,6 +1,8 @@
+注：推荐根据README中docker部署一节直接下载`docker-compose.yml`，并从docker hub拉取官方镜像。需要自己手动构建镜像的才需要看以下内容：
+
 ### 1.修改配置
 
-首先，在[docker-compose.yaml](https://github.com/zhayujie/chatgpt-on-wechat/blob/master/docker/docker-compose.yaml)文件里修改所需导入的环境变量。
+首先，在[docker-compose.yaml](https://github.com/zhayujie/chatgpt-on-wechat/blob/master/docker/docker-compose.yaml)文件里修改所需导入的环境变量。(还需要指定 build 配置)
 
 ### 2.构建镜像
 然后，使用docker-compose启动容器运行：
