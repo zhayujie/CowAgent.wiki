@@ -1,4 +1,3 @@
-# CowAgent 管理脚本使用指南
 
 本文档介绍如何使用 `run.sh` 脚本部署和管理 CowAgent 项目。
 
