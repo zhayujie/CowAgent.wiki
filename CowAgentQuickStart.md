@@ -1,6 +1,6 @@
 # CowAgent项目安装运行脚本
 
-本文档介绍如何使用 `run.sh` 脚本部署和管理 CowAgent 项目。
+本文档介绍如何在Linux和Macos系统使用 `run.sh` 脚本部署和管理 CowAgent 项目，Windows系统请参考[快速开始](https://docs.link-ai.tech/cow/quick-start)进行安装。
 
 ## 目录
 
@@ -32,7 +32,7 @@
 bash <(curl -sS https://cdn.link-ai.tech/code/cow/run.sh)
 ```
 
-脚本执行流程：
+脚本自动执行流程：
 
 1. 检查 Python 环境（需要 Python 3.7+）
 2. 安装必要工具（git、curl 等）
