@@ -1,5 +1,8 @@
 # CowAgent项目安装运行脚本
 
+> 最新文档请查看: [快速开始](https://docs.cowagent.ai/guide/quick-start)
+
+
 本文档介绍如何在Linux和Macos系统使用 `run.sh` 脚本部署和管理 CowAgent 项目，Windows系统请参考[快速开始](https://docs.link-ai.tech/cow/quick-start)进行安装。
 
 ## 目录
